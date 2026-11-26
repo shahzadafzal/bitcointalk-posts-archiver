@@ -1,0 +1,16 @@
+# Python / editor
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+
+# Local test pages
+*.html
+
+# Separate puzzle project kept in this folder (not part of this repo)
+lauda_easyseed.py
+verify_key.py
+data.txt
+hits.txt
+wordlist/
+wordlist.zip
